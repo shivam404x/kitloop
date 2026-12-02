@@ -10,6 +10,7 @@ export async function seedDatabaseIfEmpty() {
   const demoPasswordHash = await bcrypt.hash('kitloop123', 10);
 
   const sellerAarav = await db.users.create({
+    id: '670000000000000000000001',
     displayName: 'Aarav Sharma',
     email: 'aarav.seller@campus.edu',
     passwordHash: demoPasswordHash,
@@ -21,6 +22,7 @@ export async function seedDatabaseIfEmpty() {
   });
 
   const buyerPriya = await db.users.create({
+    id: '670000000000000000000002',
     displayName: 'Priya Verma',
     email: 'priya.buyer@campus.edu',
     passwordHash: demoPasswordHash,
@@ -32,6 +34,7 @@ export async function seedDatabaseIfEmpty() {
   });
 
   const seniorRohan = await db.users.create({
+    id: '670000000000000000000003',
     displayName: 'Rohan Malhotra',
     email: 'rohan.senior@campus.edu',
     passwordHash: demoPasswordHash,
@@ -43,6 +46,7 @@ export async function seedDatabaseIfEmpty() {
   });
 
   const moderator = await db.users.create({
+    id: '670000000000000000000004',
     displayName: 'KitLoop Campus Mod',
     email: 'mod@kitloop.campus',
     passwordHash: demoPasswordHash,
@@ -55,6 +59,7 @@ export async function seedDatabaseIfEmpty() {
 
   const demoListings = [
     {
+      id: '671000000000000000000001',
       sellerId: sellerAarav.id,
       campusId: 'ncu-gurugram',
       title: 'Engineering Mathematics Vol. 1 & 2 (B.S. Grewal)',
@@ -71,6 +76,7 @@ export async function seedDatabaseIfEmpty() {
       isDemo: true,
     },
     {
+      id: '671000000000000000000002',
       sellerId: sellerAarav.id,
       campusId: 'ncu-gurugram',
       title: 'Casio fx-991ES Plus Scientific Calculator (2nd Edition)',
@@ -87,6 +93,7 @@ export async function seedDatabaseIfEmpty() {
       isDemo: true,
     },
     {
+      id: '671000000000000000000003',
       sellerId: seniorRohan.id,
       campusId: 'ncu-gurugram',
       title: 'White Cotton Lab Coat (Size M) + Safety Goggles',
@@ -103,6 +110,7 @@ export async function seedDatabaseIfEmpty() {
       isDemo: true,
     },
     {
+      id: '671000000000000000000004',
       sellerId: seniorRohan.id,
       campusId: 'ncu-gurugram',
       title: 'Engineering Drawing Mini-Drafter & Compass Set',
@@ -119,6 +127,7 @@ export async function seedDatabaseIfEmpty() {
       isDemo: true,
     },
     {
+      id: '671000000000000000000005',
       sellerId: seniorRohan.id,
       campusId: 'ncu-gurugram',
       title: 'Single-Speed Campus Commuter Cycle + U-Lock',
@@ -135,6 +144,7 @@ export async function seedDatabaseIfEmpty() {
       isDemo: true,
     },
     {
+      id: '671000000000000000000006',
       sellerId: sellerAarav.id,
       campusId: 'ncu-gurugram',
       title: 'LED Study Desk Lamp + 1.2L Electric Kettle',
@@ -151,6 +161,7 @@ export async function seedDatabaseIfEmpty() {
       isDemo: true,
     },
     {
+      id: '671000000000000000000007',
       sellerId: buyerPriya.id,
       campusId: 'amity-gurugram',
       title: 'Introduction to Algorithms (CLRS 3rd Ed.) Reference Copy',

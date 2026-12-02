@@ -32,7 +32,9 @@ export async function optionalAuth(req, _res, next) {
     }
     const token = header.slice('Bearer '.length).trim();
     const payload = jwt.verify(token, getJwtSecret());
-    const user = await db.users.findById(payload.sub);
+    const user =
+      (await db.users.findById(payload.sub)) ||
+      (payload.email ? await db.users.findByEmail(payload.email) : null);
     req.user = user ? sanitizeUser(user) : null;
     return next();
   } catch {
@@ -49,7 +51,9 @@ export async function requireAuth(req, res, next) {
   try {
     const token = header.slice('Bearer '.length).trim();
     const payload = jwt.verify(token, getJwtSecret());
-    const user = await db.users.findById(payload.sub);
+    const user =
+      (await db.users.findById(payload.sub)) ||
+      (payload.email ? await db.users.findByEmail(payload.email) : null);
     if (!user) {
       return res.status(401).json({ error: 'Account not found. Please sign in again.' });
     }

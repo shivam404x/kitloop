@@ -247,10 +247,10 @@ export function DashboardPage() {
               key={item.id}
               type="button"
               onClick={() => setTab(item.id)}
-              className={`inline-flex items-center gap-1.5 rounded-xl px-4 py-2 text-xs font-bold transition ${
+              className={`inline-flex items-center gap-1.5 rounded-xl border px-4 py-2 text-xs font-bold ${
                 tab === item.id
-                  ? 'bg-navy-900 text-white'
-                  : 'bg-white text-slate-600 border border-slate-200 hover:bg-slate-100'
+                  ? 'border-navy-900 bg-navy-900 text-white'
+                  : 'border-slate-200 bg-white text-slate-600 hover:bg-slate-100'
               }`}
             >
               <Icon className="h-3.5 w-3.5" />
