@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" fill="none">
+  <rect width="640" height="480" fill="#EFF6FF"/>
+  <circle cx="145" cy="105" r="75" fill="#FEF3C7"/>
+  <circle cx="205" cy="295" r="72" stroke="#0F2744" stroke-width="12"/>
+  <circle cx="205" cy="295" r="14" fill="#F59E0B"/>
+  <circle cx="435" cy="295" r="72" stroke="#0F2744" stroke-width="12"/>
+  <circle cx="435" cy="295" r="14" fill="#F59E0B"/>
+  <path d="M205 295 L295 190 L400 190 L315 295 Z" stroke="#0E9488" stroke-width="12" stroke-linejoin="round"/>
+  <path d="M295 190 L275 150 M255 150 L300 150" stroke="#0F2744" stroke-width="10" stroke-linecap="round"/>
+  <path d="M435 295 L392 150 L425 142" stroke="#0F2744" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="320" y="422" text-anchor="middle" font-family="system-ui, sans-serif" font-size="22" font-weight="700" fill="#0F2744">Campus Commuter Cycle + U-Lock</text>
+</svg>

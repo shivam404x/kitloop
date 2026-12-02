@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" fill="none">
+  <rect width="640" height="480" fill="#F0FDFA"/>
+  <circle cx="120" cy="95" r="85" fill="#FEF3C7"/>
+  <circle cx="520" cy="390" r="105" fill="#DBEAFE"/>
+  <rect x="220" y="70" width="200" height="310" rx="24" fill="#0F2744"/>
+  <rect x="242" y="96" width="156" height="64" rx="10" fill="#CCFBF1"/>
+  <text x="386" y="136" text-anchor="end" font-family="monospace" font-size="18" font-weight="700" fill="#0F2744">sin(π/4)=0.71</text>
+  <rect x="244" y="178" width="44" height="24" rx="6" fill="#0E9488"/>
+  <rect x="298" y="178" width="44" height="24" rx="6" fill="#0E9488"/>
+  <rect x="352" y="178" width="44" height="24" rx="6" fill="#F59E0B"/>
+  <rect x="244" y="214" width="32" height="28" rx="6" fill="#334155"/>
+  <rect x="285" y="214" width="32" height="28" rx="6" fill="#334155"/>
+  <rect x="326" y="214" width="32" height="28" rx="6" fill="#334155"/>
+  <rect x="367" y="214" width="30" height="28" rx="6" fill="#0E9488"/>
+  <rect x="244" y="252" width="32" height="28" rx="6" fill="#334155"/>
+  <rect x="285" y="252" width="32" height="28" rx="6" fill="#334155"/>
+  <rect x="326" y="252" width="32" height="28" rx="6" fill="#334155"/>
+  <rect x="367" y="252" width="30" height="28" rx="6" fill="#0E9488"/>
+  <rect x="244" y="290" width="32" height="28" rx="6" fill="#334155"/>
+  <rect x="285" y="290" width="32" height="28" rx="6" fill="#334155"/>
+  <rect x="326" y="290" width="32" height="28" rx="6" fill="#334155"/>
+  <rect x="367" y="290" width="30" height="66" rx="6" fill="#F59E0B"/>
+  <rect x="244" y="328" width="73" height="28" rx="6" fill="#334155"/>
+  <rect x="326" y="328" width="32" height="28" rx="6" fill="#334155"/>
+  <text x="320" y="425" text-anchor="middle" font-family="system-ui, sans-serif" font-size="22" font-weight="700" fill="#0F2744">Casio fx-991ES Plus Calculator</text>
+</svg>

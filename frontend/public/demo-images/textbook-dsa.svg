@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" fill="none">
+  <rect width="640" height="480" fill="#F1F5F9"/>
+  <circle cx="135" cy="110" r="85" fill="#D7F7F3"/>
+  <rect x="200" y="95" width="240" height="265" rx="14" fill="#0F2744"/>
+  <rect x="220" y="95" width="18" height="265" fill="#0E9488"/>
+  <rect x="260" y="140" width="145" height="18" rx="6" fill="#F59E0B"/>
+  <rect x="260" y="175" width="115" height="12" rx="6" fill="#CBD5E1"/>
+  <rect x="260" y="200" width="130" height="12" rx="6" fill="#94A3B8"/>
+  <circle cx="332" cy="275" r="34" fill="#0E9488"/>
+  <path d="M318 275 L330 287 L348 264" stroke="#FFFFFF" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="320" y="422" text-anchor="middle" font-family="system-ui, sans-serif" font-size="22" font-weight="700" fill="#0F2744">Algorithms Reference Textbook</text>
+</svg>
